@@ -33,6 +33,7 @@ logs/
 # Runtime output
 Downloaded/
 Transcripts/
+exports/
 dy_downloader.db
 *.db
 *.sqlite

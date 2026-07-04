@@ -1,3 +1,34 @@
+# DYVideo2Text
+
+把抖音视频下载到本地，使用本地 `faster-whisper-small` 模型转写音频文案，并导出到 Markdown 知识库。
+
+完整中文使用说明见：
+
+```text
+docs/DYVideo2Text使用说明.md
+```
+
+本项目基于 `jiji262/douyin-downloader` 的下载能力扩展了本地转写和 Markdown 导出流程。常用命令：
+
+```bash
+python run.py -c config.yml
+python scripts/transcribe_and_export.py
+```
+
+默认视频素材目录：
+
+```text
+/Users/liweiye/Downloads/视频素材/渣男语录素材
+```
+
+默认 Markdown 输出目录：
+
+```text
+/Users/liweiye/IdeaProjects/MD/知识库/抖音文案库/渣男语录
+```
+
+---
+
 # Douyin Downloader V2.0
 
 <p align="center">
